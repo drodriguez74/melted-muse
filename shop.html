@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Shop the full Melted Muse case — hand-poured wax pastries in six shapes, rotating seasonally.">
-<title>Shop the Case — Melted Muse</title>
+<meta name="description" content="Melted Muse soy wax melt shapes and scents, plus the Christmas 2026 gift kits.">
+<title>The Collection — Melted Muse</title>
 <link rel="alternate" hreflang="en" href="https://melted-muse-three.vercel.app/shop.html">
 <link rel="alternate" hreflang="es" href="https://melted-muse-three.vercel.app/es/shop.html">
 <link rel="alternate" hreflang="x-default" href="https://melted-muse-three.vercel.app/shop.html">
@@ -90,6 +90,25 @@
       <circle cx="60" cy="70" r="4.4" fill="var(--pink-deep)"/>
       <circle cx="30" cy="56" r="4.4" fill="var(--teal)"/>
     </symbol>
+    <symbol id="flower-glyph" viewBox="0 0 100 100">
+      <g fill="var(--pink)"><circle cx="50" cy="24" r="17"/><circle cx="73" cy="37" r="17"/><circle cx="73" cy="63" r="17"/><circle cx="50" cy="76" r="17"/><circle cx="27" cy="63" r="17"/><circle cx="27" cy="37" r="17"/><circle cx="50" cy="50" r="24"/></g>
+      <circle cx="50" cy="50" r="11" fill="var(--pink-deep)"/>
+    </symbol>
+    <symbol id="butterfly-glyph" viewBox="0 0 100 100">
+      <g fill="var(--pink)"><ellipse cx="29" cy="37" rx="23" ry="19" transform="rotate(25 29 37)"/><ellipse cx="71" cy="37" rx="23" ry="19" transform="rotate(-25 71 37)"/><ellipse cx="34" cy="66" rx="17" ry="14" transform="rotate(-25 34 66)"/><ellipse cx="66" cy="66" rx="17" ry="14" transform="rotate(25 66 66)"/></g>
+      <rect x="46" y="26" width="8" height="52" rx="4" fill="var(--pink-deep)"/>
+    </symbol>
+    <symbol id="tree-glyph" viewBox="0 0 100 100">
+      <path fill="var(--teal)" d="M50,8 L70,34 L61,34 L79,56 L68,56 L86,80 L14,80 L32,56 L21,56 L39,34 L30,34 Z"/>
+      <rect x="43" y="80" width="14" height="12" rx="2" fill="#C98F62"/>
+      <g fill="var(--white)"><circle cx="48" cy="30" r="2.6"/><circle cx="58" cy="50" r="2.6"/><circle cx="39" cy="68" r="2.6"/><circle cx="64" cy="71" r="2.6"/></g>
+    </symbol>
+    <symbol id="ginger-glyph" viewBox="0 0 100 100">
+      <g stroke="#C98F62" stroke-width="18" stroke-linecap="round" fill="none"><path d="M24,48 L76,48"/><path d="M50,45 L50,65 L34,86"/><path d="M50,65 L66,86"/></g>
+      <circle cx="50" cy="25" r="18" fill="#C98F62"/>
+      <g fill="var(--white)"><circle cx="43" cy="22" r="2.8"/><circle cx="57" cy="22" r="2.8"/><circle cx="50" cy="52" r="3"/><circle cx="50" cy="63" r="3"/></g>
+      <path d="M43,31 Q50,37 57,31" stroke="var(--white)" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </symbol>
   </defs>
 </svg>
 
@@ -104,7 +123,7 @@
     <a href="contact.html">Contact</a>
   </div>
   <div class="nav-right">
-    <a class="nav-cta" href="#case-grid">Shop the Case</a>
+    <a class="nav-cta" href="https://wa.me/message/Y43ABP725CSFM1" target="_blank" rel="noopener">Order</a>
     <a class="lang-switch" href="/es/shop.html" aria-label="Cambiar a español">
       <svg class="lang-icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>
       <span>ES</span>
@@ -113,66 +132,98 @@
 </nav>
 
 <header class="page-header">
-  <p class="eyebrow">The Full Case</p>
-  <h1>Six shapes.<br>Always fresh-poured.</h1>
-  <p>Every piece is cast to order and cures for five to seven days before it ships — a hand-poured
-    house, not a stockroom.</p>
+  <p class="eyebrow">The Collection</p>
+  <h1>Soy wax melts,<br>poured by hand.</h1>
+  <p>From fresh and clean to sweet and cozy, there’s a scent for every mood. Orders are taken on WhatsApp.</p>
 </header>
 
 <section class="section" id="case-grid">
+  <div class="section-head">
+    <h2>Shapes</h2>
+    <p>Some of the shapes we’ve poured. Ask us what’s available right now.</p>
+  </div>
+  <div class="card-grid card-grid-4">
+    <div class="card card-static">
+      <svg class="glyph" viewBox="0 0 100 100"><use href="#flower-glyph"/></svg>
+      <h3>Blossoms</h3>
+      <p>Soft petal shapes, one melt at a time.</p>
+    </div>
+    <div class="card card-static">
+      <svg class="glyph" viewBox="0 0 100 100"><use href="#butterfly-glyph"/></svg>
+      <h3>Butterflies</h3>
+      <p>A little piece of spring for your warmer.</p>
+    </div>
+    <div class="card card-static">
+      <svg class="glyph" viewBox="0 0 100 100"><use href="#tree-glyph"/></svg>
+      <h3>Christmas Trees</h3>
+      <p>A holiday favorite, poured by hand.</p>
+    </div>
+    <div class="card card-static">
+      <svg class="glyph" viewBox="0 0 100 100"><use href="#ginger-glyph"/></svg>
+      <h3>Gingerbread</h3>
+      <p>Ginger, cinnamon, sugar and vanilla.</p>
+    </div>
+  </div>
+  <div class="section-cta">
+    <a class="btn-primary" href="https://wa.me/message/Y43ABP725CSFM1" target="_blank" rel="noopener">Ask on WhatsApp</a>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="section-head">
+    <h2>Scents we’ve poured</h2>
+    <p>2027 scents are coming soon.</p>
+  </div>
+  <div class="notes-row">
+    <span class="note-chip">Baby Powder</span>
+    <span class="note-chip">Field of Tulips</span>
+    <span class="note-chip">Frasier Fir</span>
+    <span class="note-chip">Apple Harvest</span>
+    <span class="note-chip">Cranberry Woods</span>
+    <span class="note-chip">Sugar Cookie Royale</span>
+    <span class="note-chip">Hansel and Gretel’s House</span>
+    <span class="note-chip">Winter Fairy</span>
+    <span class="note-chip">Peppermint Element</span>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;" id="christmas">
+  <div class="section-head">
+    <h2>Christmas 2026 Gift Kits</h2>
+    <p>Orders for this season are closed.</p>
+  </div>
   <div class="card-grid">
-    <a class="card" id="glazed" href="#glazed">
-      <svg class="glyph" viewBox="0 0 100 100"><use href="#donut-glyph"/></svg>
-      <h3>The Glazed</h3>
-      <p class="scent">Vanilla Bean &amp; Brown Sugar</p>
-      <p>Our signature drip, cast in soy-coconut wax with a hand-painted glaze.</p>
-      <p class="price">$34</p>
-    </a>
-    <a class="card" id="old-fashioned" href="#old-fashioned">
-      <svg class="glyph" viewBox="0 0 100 100"><use href="#donut-glyph-2"/></svg>
-      <h3>The Old Fashioned</h3>
-      <p class="scent">Salted Caramel</p>
-      <p>A deeper cast with a cinnamon-dusted crackle finish.</p>
-      <p class="price">$34</p>
-    </a>
-    <a class="card" id="macaron" href="#macaron">
-      <svg class="glyph" viewBox="0 0 100 100"><use href="#macaron-glyph"/></svg>
-      <h3>The Macaron</h3>
-      <p class="scent">Rose &amp; Pistachio</p>
-      <p>A two-shell pour with a stacked wick, styled for the nightstand.</p>
-      <p class="price">$29</p>
-    </a>
-    <a class="card" id="fig-macaron" href="#fig-macaron">
-      <svg class="glyph" viewBox="0 0 100 100"><use href="#macaron-glyph-2"/></svg>
-      <h3>The Fig Macaron</h3>
-      <p class="scent">Fig &amp; Amber</p>
-      <p>Deeper, warmer, built for the low-light hours.</p>
-      <p class="price">$29</p>
-    </a>
-    <a class="card" id="sugar-cookie" href="#sugar-cookie">
-      <svg class="glyph" viewBox="0 0 100 100"><use href="#cookie-glyph"/></svg>
-      <h3>The Sugar Cookie</h3>
-      <p class="scent">Vanilla Musk</p>
-      <p>Textured crumb finish, funfetti flecks made of real botanical wax chips.</p>
-      <p class="price">$26</p>
-    </a>
-    <a class="card" id="funfetti-cookie" href="#funfetti-cookie">
-      <svg class="glyph" viewBox="0 0 100 100"><use href="#cookie-glyph-2"/></svg>
-      <h3>The Funfetti</h3>
-      <p class="scent">Toasted Marshmallow</p>
-      <p>Our lightest pour, dusted with pink peppercorn for edge.</p>
-      <p class="price">$26</p>
-    </a>
+    <div class="card card-static">
+      <svg class="glyph" viewBox="0 0 100 100"><use href="#tree-glyph"/></svg>
+      <h3>Classic Christmas</h3>
+      <p class="scent">Frasier Fir · Apple Harvest · Cranberry Woods</p>
+      <p>Traditional and cozy: fresh fir, spiced apple and tart berry.</p>
+      <p class="price">$28 <span class="badge">Orders closed</span></p>
+    </div>
+    <div class="card card-static">
+      <svg class="glyph" viewBox="0 0 100 100"><use href="#ginger-glyph"/></svg>
+      <h3>Cozy Bakery</h3>
+      <p class="scent">Sugar Cookie Royale · Hansel and Gretel’s House · Apple Harvest</p>
+      <p>Sweet and warm: sugar cookie, gingerbread and spiced apple.</p>
+      <p class="price">$28 <span class="badge">Orders closed</span></p>
+    </div>
+    <div class="card card-static">
+      <svg class="glyph" viewBox="0 0 100 100"><use href="#flower-glyph"/></svg>
+      <h3>Fresh &amp; Bright</h3>
+      <p class="scent">Winter Fairy · Peppermint Element · Cranberry Woods</p>
+      <p>Light and fresh: soft florals, cool peppermint and cranberry.</p>
+      <p class="price">$28 <span class="badge">Orders closed</span></p>
+    </div>
   </div>
 </section>
 
 <section class="news">
-  <h2>First dibs on new flavors</h2>
-  <p>New shapes drop in small batches — join the list to shop before the case sells out.</p>
-  <form class="news-form" action="contact.html" method="get">
-    <input type="email" name="email" placeholder="you@email.com" required>
-    <button type="submit">Get on the list</button>
-  </form>
+  <h2>New 2027 scents are coming</h2>
+  <p>New scents, new launches and cozy surprises. Follow along, or message us to ask what’s next.</p>
+  <div class="news-actions">
+    <a class="btn-light" href="https://www.instagram.com/meltedmuse2026/" target="_blank" rel="noopener">Follow @meltedmuse2026</a>
+    <a class="btn-dark" href="https://wa.me/message/Y43ABP725CSFM1" target="_blank" rel="noopener">Message us on WhatsApp</a>
+  </div>
 </section>
 
 <footer>
@@ -186,9 +237,11 @@
       <a href="journal.html">Journal</a>
       <a href="wholesale.html">Wholesale</a>
       <a href="contact.html">Contact</a>
+      <a href="https://www.instagram.com/meltedmuse2026/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/message/Y43ABP725CSFM1" target="_blank" rel="noopener">WhatsApp</a>
     </div>
   </div>
-  <p class="footer-fine">Melted Muse Studio — Sugar Case Concept</p>
+  <p class="footer-fine">Melted Muse — Handmade in Pembroke Pines, FL</p>
 </footer>
 
 </body>

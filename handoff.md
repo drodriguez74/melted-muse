@@ -14,3 +14,9 @@
 - Shop's 3 extra products (Old Fashioned, Fig Macaron, Funfetti) reuse existing glyphs, no unique art.
 - No Vercel deploy check since the rebrand — confirm `assets/` and `css/` serve correctly in production.
 - Price ladder/copy on Sugar Case pages not reconciled with `docs/product-line.md` or `docs/vision.md`.
+
+## 2026-12-22: site content synced to Instagram (@meltedmuse2026)
+
+All 18 pages (EN + ES) now describe what the posts show: soy wax melts, Pembroke Pines FL, WhatsApp ordering, Christmas 2026 kits ($28, orders closed), 2027 scents coming. Invented products, prices, emails, soy-coconut and cure-time claims removed. Journal filenames are unchanged but hold new articles. This supersedes the "Not done" items above about mailto addresses, shop glyphs and price reconciliation.
+
+Open: real product photos; 2027 scents and melt prices; what "Fusion Drops" (IG bio) are; whether to keep the wholesale page.
